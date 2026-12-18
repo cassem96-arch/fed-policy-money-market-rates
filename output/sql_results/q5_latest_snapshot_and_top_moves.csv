@@ -1,0 +1,11 @@
+date_str,series_id,series_name,value,period_change,move_direction,trend_state,regime,is_unusual
+2024-09-19,SOFR,Secured Overnight Financing (SOFR),4.82,-0.51,Down,Downtrend,High,True
+2024-12-19,SOFR,Secured Overnight Financing (SOFR),4.3,-0.27,Down,Downtrend,Medium,True
+2025-09-18,SOFR,Secured Overnight Financing (SOFR),4.14,-0.24,Down,Uptrend,Medium,True
+2026-12-10,SOFR,Secured Overnight Financing (SOFR),4.15,0.24,Up,Uptrend,Medium,True
+2025-12-11,SOFR,Secured Overnight Financing (SOFR),3.66,-0.24,Down,Downtrend,Low,True
+2026-09-17,SOFR,Secured Overnight Financing (SOFR),3.85,0.23,Up,Uptrend,Low,True
+2025-10-30,SOFR,Secured Overnight Financing (SOFR),4.04,-0.23,Down,Downtrend,Medium,True
+2024-11-08,SOFR,Secured Overnight Financing (SOFR),4.6,-0.22,Down,Downtrend,High,True
+2025-10-31,SOFR,Secured Overnight Financing (SOFR),4.22,0.18,Up,Downtrend,Medium,True
+2025-12-31,SOFR,Secured Overnight Financing (SOFR),3.87,0.16,Up,Downtrend,Low,True

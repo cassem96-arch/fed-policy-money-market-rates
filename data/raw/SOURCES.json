@@ -1,0 +1,78 @@
+{
+  "source": "Federal Reserve Bank of St. Louis, FRED",
+  "download_pattern": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=<SERIES_ID>",
+  "series": [
+    {
+      "series_id": "DFF",
+      "name": "Effective Federal Funds Rate",
+      "frequency": "Daily, percent",
+      "url": "https://fred.stlouisfed.org/series/DFF",
+      "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFF",
+      "pulled_at_ct": "2026-12-18 04:46 CT",
+      "first_observation": "1954-07-01",
+      "last_observation": "2026-12-16",
+      "rows": 26467,
+      "sha256": "0ce5265df26256af9e9cc501666f1daee951caabedd9699a19d08b6adbd883aa"
+    },
+    {
+      "series_id": "SOFR",
+      "name": "Secured Overnight Financing (SOFR)",
+      "frequency": "Daily, percent",
+      "url": "https://fred.stlouisfed.org/series/SOFR",
+      "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SOFR",
+      "pulled_at_ct": "2026-12-18 04:46 CT",
+      "first_observation": "2018-04-03",
+      "last_observation": "2026-12-16",
+      "rows": 2272,
+      "sha256": "9ba3d28e872e093da98362434b9369e77ccf2c22bb6a2f6ac75a0237bfe24a2c"
+    },
+    {
+      "series_id": "OBFR",
+      "name": "Overnight Bank Funding (OBFR)",
+      "frequency": "Daily, percent",
+      "url": "https://fred.stlouisfed.org/series/OBFR",
+      "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=OBFR",
+      "pulled_at_ct": "2026-12-18 04:46 CT",
+      "first_observation": "2016-03-01",
+      "last_observation": "2026-12-16",
+      "rows": 2817,
+      "sha256": "59efee92c4516e1997e8d8ec0b052161f917890d788921a4af3c57605cc055f3"
+    },
+    {
+      "series_id": "IORB",
+      "name": "Interest on Reserve Balances",
+      "frequency": "Daily, percent",
+      "url": "https://fred.stlouisfed.org/series/IORB",
+      "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=IORB",
+      "pulled_at_ct": "2026-12-18 04:46 CT",
+      "first_observation": "2021-07-29",
+      "last_observation": "2026-12-18",
+      "rows": 1969,
+      "sha256": "4956d3e45f31def1f46feea5275ea9869694700347b8daedd2432ccb20d1fe07"
+    },
+    {
+      "series_id": "DTB3",
+      "name": "3-Month Treasury Bill Rate",
+      "frequency": "Daily, percent",
+      "url": "https://fred.stlouisfed.org/series/DTB3",
+      "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTB3",
+      "pulled_at_ct": "2026-12-18 04:46 CT",
+      "first_observation": "1954-01-04",
+      "last_observation": "2026-12-16",
+      "rows": 19033,
+      "sha256": "0d3524022755ba1081c3805d6f819f30f0780cafdf59eb29754be6489d1065c8"
+    },
+    {
+      "series_id": "DPRIME",
+      "name": "Bank Prime Loan Rate",
+      "frequency": "Daily, percent",
+      "url": "https://fred.stlouisfed.org/series/DPRIME",
+      "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DPRIME",
+      "pulled_at_ct": "2026-12-18 04:46 CT",
+      "first_observation": "1955-08-04",
+      "last_observation": "2026-12-14",
+      "rows": 18618,
+      "sha256": "2e856f9a4df073cb6e17be1dc043d3d8aa14f6dd6cf01d55013ffde377382dd8"
+    }
+  ]
+}

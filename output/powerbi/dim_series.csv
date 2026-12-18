@@ -1,0 +1,7 @@
+series_id,series_name,unit,change_kind,frequency,is_primary,is_regime_indicator
+DFF,Effective Federal Funds Rate,%,diff,"Daily, percent",False,False
+SOFR,Secured Overnight Financing (SOFR),%,diff,"Daily, percent",True,True
+OBFR,Overnight Bank Funding (OBFR),%,diff,"Daily, percent",False,False
+IORB,Interest on Reserve Balances,%,diff,"Daily, percent",False,False
+DTB3,3-Month Treasury Bill Rate,%,diff,"Daily, percent",False,False
+DPRIME,Bank Prime Loan Rate,%,diff,"Daily, percent",False,False

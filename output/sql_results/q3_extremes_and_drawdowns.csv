@@ -1,0 +1,7 @@
+series_id,series_name,period_min,period_max,worst_drawdown,worst_drawdown_date
+DFF,Effective Federal Funds Rate,3.62,5.33,-1.71,2026-05-19
+DPRIME,Bank Prime Loan Rate,6.75,8.5,-1.75,2025-12-11
+DTB3,3-Month Treasury Bill Rate,3.52,5.26,-1.74,2026-01-07
+IORB,Interest on Reserve Balances,3.65,5.4,-1.75,2025-12-11
+OBFR,Overnight Bank Funding (OBFR),3.61,5.33,-1.72,2026-05-21
+SOFR,Secured Overnight Financing (SOFR),3.5,5.4,-1.9,2026-05-20

@@ -1,0 +1,31 @@
+{
+  "cleaning": {
+    "frequency": "daily",
+    "warmup_start": "2023-09-01",
+    "analysis_start": "2024-01-01",
+    "common_end_date": "2026-12-14",
+    "rows_loaded": 1205,
+    "holiday_rows_dropped": 0,
+    "partial_rows_after_end_dropped": 4,
+    "leading_na_rows_dropped": 0,
+    "ffill_counts": {
+      "DFF": 0,
+      "SOFR": 39,
+      "OBFR": 35,
+      "IORB": 0,
+      "DTB3": 38,
+      "DPRIME": 12
+    },
+    "total_ffilled_cells": 124,
+    "rows_kept_with_warmup": 857,
+    "obs_in_window": 771,
+    "missing_values_remaining": 0
+  },
+  "regime_cuts": {
+    "regime_series": "SOFR",
+    "regime_label": "SOFR Rate",
+    "q33": 3.94,
+    "q67": 4.47
+  },
+  "primary_series": "SOFR"
+}
